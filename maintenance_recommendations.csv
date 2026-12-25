@@ -1,0 +1,33 @@
+Blade_ID,Predicted_Defect,Defect_Area_Percentage,Severity,Blade_Health_Score,Maintenance_Recommendation,Inspection_Priority,Model_Consistency
+1,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+2,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+3,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+4,Normal,41.41,High,20,Flag for urgent manual inspection.,Urgent Review,Review: CNN and U-Net disagree
+5,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+6,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+7,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+8,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+9,Scratch,41.41,High,20,Request detailed surface integrity assessment.,Urgent Review,No basic disagreement detected
+10,Normal,41.41,High,20,Flag for urgent manual inspection.,Urgent Review,Review: CNN and U-Net disagree
+11,Normal,41.41,High,20,Flag for urgent manual inspection.,Urgent Review,Review: CNN and U-Net disagree
+12,Scratch,41.41,High,20,Request detailed surface integrity assessment.,Urgent Review,No basic disagreement detected
+13,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+14,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+15,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+16,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+17,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+18,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+19,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+20,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+21,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+22,Normal,41.41,High,20,Flag for urgent manual inspection.,Urgent Review,Review: CNN and U-Net disagree
+23,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+24,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+25,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+26,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+27,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+28,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+29,Dent,41.41,High,20,Escalate for structural integrity assessment before continued operation.,Urgent Review,No basic disagreement detected
+30,Nick,41.41,High,20,Request urgent engineering assessment for possible crack propagation.,Urgent Review,No basic disagreement detected
+31,Corrosion,41.41,High,20,Request urgent corrosion and remaining-thickness assessment.,Urgent Review,No basic disagreement detected
+32,Normal,41.41,High,20,Flag for urgent manual inspection.,Urgent Review,Review: CNN and U-Net disagree
