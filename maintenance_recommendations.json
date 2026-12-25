@@ -1,0 +1,322 @@
+[
+    {
+        "Blade_ID":1,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":2,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":3,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":4,
+        "Predicted_Defect":"Normal",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Flag for urgent manual inspection.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"Review: CNN and U-Net disagree"
+    },
+    {
+        "Blade_ID":5,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":6,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":7,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":8,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":9,
+        "Predicted_Defect":"Scratch",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request detailed surface integrity assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":10,
+        "Predicted_Defect":"Normal",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Flag for urgent manual inspection.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"Review: CNN and U-Net disagree"
+    },
+    {
+        "Blade_ID":11,
+        "Predicted_Defect":"Normal",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Flag for urgent manual inspection.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"Review: CNN and U-Net disagree"
+    },
+    {
+        "Blade_ID":12,
+        "Predicted_Defect":"Scratch",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request detailed surface integrity assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":13,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":14,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":15,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":16,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":17,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":18,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":19,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":20,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":21,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":22,
+        "Predicted_Defect":"Normal",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Flag for urgent manual inspection.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"Review: CNN and U-Net disagree"
+    },
+    {
+        "Blade_ID":23,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":24,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":25,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":26,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":27,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":28,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":29,
+        "Predicted_Defect":"Dent",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Escalate for structural integrity assessment before continued operation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":30,
+        "Predicted_Defect":"Nick",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent engineering assessment for possible crack propagation.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":31,
+        "Predicted_Defect":"Corrosion",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Request urgent corrosion and remaining-thickness assessment.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"No basic disagreement detected"
+    },
+    {
+        "Blade_ID":32,
+        "Predicted_Defect":"Normal",
+        "Defect_Area_Percentage":41.41,
+        "Severity":"High",
+        "Blade_Health_Score":20,
+        "Maintenance_Recommendation":"Flag for urgent manual inspection.",
+        "Inspection_Priority":"Urgent Review",
+        "Model_Consistency":"Review: CNN and U-Net disagree"
+    }
+]
