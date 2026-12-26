@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TURBOVISION AI | Blade Intelligence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="brand" href="#home"><span class="brand-icon">✦</span> TURBO<span>VISION</span> AI</a>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#inspection">Inspection</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#history">History</a>
+  </div>
+  <a class="nav-cta" href="#inspection">New Inspection ↗</a>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> INTELLIGENT INDUSTRIAL INSPECTION</div>
+    <h1>THE FUTURE OF<br><span>TURBINE</span> INSPECTION</h1>
+    <p>AI-powered blade defect classification, visual explainability and intelligent maintenance assistance in one inspection platform.</p>
+    <a class="primary-btn" href="#inspection">Start Inspection <span>→</span></a>
+    <div class="hero-stats">
+      <div><strong>05</strong><small>DEFECT CLASSES</small></div>
+      <div><strong>02</strong><small>AI MODELS</small></div>
+      <div><strong>24/7</strong><small>INSPECTION ACCESS</small></div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="art-glow"></div>
+    <div class="art-ring ring-a"></div>
+    <div class="art-ring ring-b"></div>
+    <div class="gear">⚙</div>
+    <div class="art-label">AI POWERED<br>ANALYSIS</div>
+    <div class="art-dot"></div>
+  </div>
+</header>
+
+<section class="section inspection" id="inspection">
+  <div class="section-heading">
+    <span>01 / INSPECTION MODULE</span>
+    <h2>Blade <em>Inspection</em></h2>
+    <p>Upload a blade image to run CNN classification, U-Net segmentation and Grad-CAM explainability.</p>
+  </div>
+
+  <div class="upload-layout">
+    <div class="upload-box" id="dropArea">
+      <div class="upload-symbol">↑</div>
+      <h3>Upload Blade Image</h3>
+      <p>Drag and drop your image here, or browse your computer.</p>
+      <input type="file" id="imageInput" accept="image/png,image/jpeg,image/jpg" hidden>
+      <button class="secondary-btn" id="browseBtn">Browse Image</button>
+      <small>SUPPORTED: JPG · JPEG · PNG</small>
+    </div>
+    <div class="preview-panel">
+      <div class="panel-title"><span>IMAGE PREVIEW</span><span class="live-dot">● READY</span></div>
+      <div class="preview-box">
+        <img id="previewImage" alt="Selected blade image">
+        <span id="previewPlaceholder">Your selected image will appear here</span>
+      </div>
+      <button class="primary-btn full" id="analyzeBtn" disabled>Run AI Inspection →</button>
+      <p id="statusMessage" class="status-message">Waiting for image upload.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section dashboard" id="dashboard">
+  <div class="section-heading">
+    <span>02 / INTELLIGENT ANALYTICS</span>
+    <h2>Inspection <em>Dashboard</em></h2>
+    <p>A unified view of defect classification, visual analysis and maintenance intelligence.</p>
+  </div>
+
+  <div id="dashboardEmpty" class="empty-state">
+    <div class="empty-symbol">◈</div>
+    <h3>Your inspection workspace is ready</h3>
+    <p>Upload a blade image and run an inspection to populate all ten dashboard modules.</p>
+    <a href="#inspection" class="secondary-btn">Go to inspection ↑</a>
+  </div>
+
+  <div id="dashboardContent" hidden>
+    <div class="report-heading">
+      <div>
+        <div class="eyebrow">AI INSPECTION REPORT</div>
+        <h2 id="inspectionTitle">Blade Inspection</h2>
+        <p id="inspectionMeta">Inspection metadata</p>
+      </div>
+      <span class="status-pill">● ANALYSIS COMPLETE</span>
+    </div>
+
+    <!-- OUTPUT 1 -->
+    <div class="module-heading"><span>01</span><div><h3>Defect Classification</h3><p>CNN prediction and model confidence</p></div></div>
+    <div class="metric-grid">
+      <article class="metric-card accent-blue">
+        <small>DETECTED DEFECT</small>
+        <strong id="predictedDefect">--</strong>
+        <span>Predicted class</span>
+      </article>
+      <article class="metric-card accent-cyan">
+        <small>MODEL CONFIDENCE</small>
+        <strong id="confidenceValue">--%</strong>
+        <span>Softmax confidence</span>
+      </article>
+      <article class="metric-card accent-purple">
+        <small>INSPECTION ID</small>
+        <strong id="inspectionId">--</strong>
+        <span>Unique session record</span>
+      </article>
+      <article class="metric-card accent-green">
+        <small>MODEL STATUS</small>
+        <strong>2 / 2</strong>
+        <span>CNN + U-Net loaded</span>
+      </article>
+    </div>
+
+    <!-- OUTPUT 2 -->
+    <div class="module-heading"><span>02</span><div><h3>Defect Probability Analysis</h3><p>Comparison of all five classification probabilities</p></div></div>
+    <div class="panel">
+      <div class="panel-top"><div><span class="eyebrow">CNN CLASSIFICATION</span><h3>Class-wise probability</h3></div><span class="tag">LIVE MODEL OUTPUT</span></div>
+      <div class="chart-wrap"><canvas id="probabilityChart" height="230"></canvas></div>
+      <div id="probabilityBars" class="probability-list"></div>
+    </div>
+
+    <!-- OUTPUTS 3, 4, 5 -->
+    <div class="module-heading"><span>03–05</span><div><h3>Visual Intelligence</h3><p>Original image, segmentation, defect overlay and explainability</p></div></div>
+    <div class="visual-grid">
+      <article class="visual-card">
+        <div class="visual-title"><span>01 / ORIGINAL IMAGE</span><span class="visual-dot"></span></div>
+        <img id="originalOutput" alt="Original blade">
+        <p>Uploaded inspection image</p>
+      </article>
+      <article class="visual-card">
+        <div class="visual-title"><span>02 / U-NET SEGMENTATION</span><span class="visual-dot"></span></div>
+        <img id="maskOutput" alt="U-Net segmentation mask">
+        <p>Predicted defect mask</p>
+      </article>
+      <article class="visual-card">
+        <div class="visual-title"><span>03 / DEFECT OVERLAY</span><span class="visual-dot"></span></div>
+        <img id="overlayOutput" alt="Defect overlay">
+        <p>Predicted mask over original image</p>
+      </article>
+      <article class="visual-card">
+        <div class="visual-title"><span>04 / GRAD-CAM</span><span class="visual-dot"></span></div>
+        <img id="gradcamOutput" alt="Grad-CAM heatmap">
+        <p>CNN attention visualization</p>
+      </article>
+    </div>
+    <p class="note">Visualizations are model outputs. The segmentation mask and Grad-CAM require validation before engineering use.</p>
+
+    <!-- OUTPUT 6 -->
+    <div class="module-heading"><span>06</span><div><h3>Defect Severity Assessment</h3><p>Prototype severity classification and affected image area</p></div></div>
+    <div class="two-grid">
+      <div class="panel">
+        <span class="eyebrow">SEVERITY LEVEL</span>
+        <div class="severity-line"><strong id="severityValue">--</strong><span id="severityBadge" class="severity-badge">PENDING</span></div>
+        <p id="severityDescription">Severity assessment will appear after inspection.</p>
+        <div class="area-meter"><div id="areaMeterFill"></div></div>
+        <div class="meter-labels"><span>Predicted affected area</span><strong id="areaValue">--%</strong></div>
+        <p class="note" id="severityNote">Prototype heuristic, not a certified engineering rating.</p>
+      </div>
+      <div class="panel">
+        <span class="eyebrow">AREA ANALYSIS</span>
+        <h3>Segmentation coverage</h3>
+        <div class="area-stat"><strong id="areaLarge">--%</strong><span>Predicted mask pixels</span></div>
+        <p class="note">This is the percentage of image pixels marked by the U-Net mask, not a calibrated physical defect measurement.</p>
+      </div>
+    </div>
+
+    <!-- OUTPUT 7 -->
+    <div class="module-heading"><span>07</span><div><h3>Blade Health Assessment</h3><p>Condition interpretation and inspection priority</p></div></div>
+    <div class="panel health-panel">
+      <div class="health-icon">✦</div>
+      <div class="health-content">
+        <span class="eyebrow">CONDITION ASSESSMENT</span>
+        <h3 id="healthCondition">Awaiting assessment</h3>
+        <p id="healthPriority">Inspection priority will appear here.</p>
+        <p class="note" id="healthScore">A validated numerical health score is not available.</p>
+      </div>
+    </div>
+
+    <!-- OUTPUT 8 -->
+    <div class="module-heading"><span>08</span><div><h3>Maintenance Recommendations</h3><p>Suggested follow-up actions based on model output</p></div></div>
+    <div class="panel">
+      <div class="recommendation-list" id="maintenanceList"></div>
+      <p class="note">Recommendations are advisory and must be reviewed by a qualified engineer.</p>
+    </div>
+
+    <!-- OUTPUT 9 -->
+    <div class="module-heading" id="history"><span>09</span><div><h3>Inspection History & Analytics</h3><p>Inspection records available during the current backend session</p></div></div>
+    <div class="panel">
+      <div class="panel-top"><div><span class="eyebrow">SESSION RECORDS</span><h3>Inspection activity</h3></div><button class="secondary-btn small-btn" id="refreshHistoryBtn">Refresh</button></div>
+      <div class="history-summary">
+        <div><small>TOTAL INSPECTIONS</small><strong id="historyCount">0</strong></div>
+        <div><small>HISTORY STATUS</small><strong>SESSION</strong></div>
+      </div>
+      <div class="chart-wrap"><canvas id="historyChart" height="180"></canvas></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>IMAGE</th><th>DEFECT</th><th>CONFIDENCE</th><th>TIME</th></tr></thead>
+          <tbody id="historyBody"><tr><td colspan="5">No inspection records yet.</td></tr></tbody>
+        </table>
+      </div>
+      <p class="note">History is stored in backend memory and resets when the server restarts.</p>
+    </div>
+
+    <!-- OUTPUT 10 -->
+    <div class="module-heading"><span>10</span><div><h3>Predictive Maintenance & Report</h3><p>Remaining useful life, risk data availability and report export</p></div></div>
+    <div class="panel">
+      <div class="predictive-grid">
+        <div class="predictive-card"><small>REMAINING USEFUL LIFE</small><strong id="rulValue">Not available</strong><span>Requires operating history</span></div>
+        <div class="predictive-card"><small>FAILURE PROBABILITY</small><strong id="failureRisk">Not available</strong><span>Requires validated risk model</span></div>
+        <div class="predictive-card"><small>NEXT INSPECTION DATE</small><strong id="nextInspection">Not available</strong><span>Requires approved maintenance schedule</span></div>
+      </div>
+      <p id="predictiveStatus" class="note">A single image cannot reliably estimate remaining useful life or failure probability.</p>
+      <div class="report-actions">
+        <div><span class="eyebrow">INSPECTION DOCUMENTATION</span><h3>Export Inspection Report</h3><p>Save the dashboard as a PDF document using your browser print dialog.</p></div>
+        <button class="primary-btn" id="downloadReportBtn">Export PDF / Print ↗</button>
+      </div>
+      <p id="reportStatus" class="note"></p>
+    </div>
+
+    <div class="panel limitations">
+      <span class="eyebrow">MODEL TRANSPARENCY</span>
+      <h3>Validation & Limitations</h3>
+      <ul id="limitationsList"></ul>
+    </div>
+
+    <button class="secondary-btn" id="backBtn">← Start New Inspection</button>
+  </div>
+</section>
+
+<section class="about-section" id="about">
+  <span class="eyebrow">ABOUT THE PLATFORM</span>
+  <h2>Intelligence Meets <em>Engineering</em></h2>
+  <p>TURBOVISION AI combines deep learning, computer vision and explainable AI to assist turbine blade inspection. This academic prototype requires real-world validation before industrial deployment.</p>
+</section>
+
+<footer>
+  <a class="brand" href="#home">✦ TURBO<span>VISION</span> AI</a>
+  <p>Intelligent Turbine Blade Inspection & Predictive Maintenance</p>
+  <small>ACADEMIC PROJECT · 2026</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
